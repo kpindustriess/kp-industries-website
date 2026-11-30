@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.kpind.co.in/sitemap.xml
