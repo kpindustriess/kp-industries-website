@@ -52,3 +52,13 @@ const yearElement = document.getElementById('year');
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
+
+
+// Basic client-side validation for the WhatsApp enquiry hand-off.
+const phoneInput = document.querySelector('#phone');
+if (phoneInput) {
+  phoneInput.addEventListener('input', () => {
+    phoneInput.setCustomValidity('');
+  });
+}
+
