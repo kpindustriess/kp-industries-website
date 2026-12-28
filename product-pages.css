@@ -87,3 +87,19 @@ footer div{color:var(--kp-gold-light)}
 .caster-enquire:hover{background:#1b4d7a;color:#fff}
 .caster-help{max-width:760px;margin:20px auto 0;padding:16px;border-left:3px solid #c9a44c;background:#f8fafc}
 @media(max-width:650px){.caster-grid{grid-template-columns:1fr}.caster-item{padding:14px}.caster-enquire{padding:9px 10px}}
+
+
+/* Shared searchable product category cards */
+.category-tools{max-width:760px;margin:28px auto 18px;padding:20px;background:#f4f7fb;border:1px solid #e3e9f1;border-radius:14px}
+.category-tools label{display:block;font-weight:800;color:#0b1f3a;margin-bottom:8px}
+.category-tools input{width:100%;padding:13px 14px;border:1px solid #ccd6e3;border-radius:8px;font:inherit;background:#fff;color:#17263a}
+.category-tools p{font-size:13px;color:#64748b;margin:10px 0 0}
+.category-grid{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.category-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;background:#fff;border:1px solid #e3e9f1;border-radius:12px;box-shadow:0 5px 18px rgba(11,31,58,.05)}
+.category-item[hidden]{display:none}
+.category-item strong,.category-item small{display:block}
+.category-item strong{font-size:14px;color:#0b1f3a}
+.category-item small{font-size:11px;line-height:1.4;color:#64748b;margin-top:4px}
+.category-enquire{flex:0 0 auto;background:#0b1f3a;color:#fff;padding:9px 12px;border-radius:7px;font-size:11px;font-weight:800}
+.category-enquire:hover{background:#1b4d7a;color:#fff}
+@media(max-width:650px){.category-grid{grid-template-columns:1fr}.category-item{padding:14px}.category-enquire{padding:9px 10px}}
