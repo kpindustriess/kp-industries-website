@@ -294,3 +294,15 @@ footer div{color:var(--kp-gold-light)}
  .nav .nav-cta{color:#fff!important}
  .product-nav{background:transparent;box-shadow:none;border:0}
 }
+
+
+/* Homepage FAQ — accessible native disclosure cards */
+.faq{background:var(--kp-soft)}
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq-list details{background:#fff;border:1px solid var(--kp-line);border-radius:12px;padding:0 20px;box-shadow:0 5px 18px rgba(11,31,58,.04)}
+.faq-list summary{cursor:pointer;list-style:none;position:relative;padding:18px 34px 18px 0;color:var(--kp-navy);font-weight:750;font-size:14px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:'+';position:absolute;right:2px;top:14px;font-size:23px;color:var(--kp-gold)}
+.faq-list details[open] summary:after{content:'−'}
+.faq-list details p{margin:0;padding:0 28px 18px 0;color:var(--kp-muted);font-size:13px;line-height:1.7}
+.faq-list summary:focus-visible{outline:2px solid var(--kp-gold);outline-offset:4px}
