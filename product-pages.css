@@ -4,3 +4,27 @@
 
 .product-detail-hero{padding:65px max(5vw,24px);display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;background:linear-gradient(120deg,#f5f7fb,#fff)}.product-detail-hero h1{font-size:clamp(34px,4.5vw,54px);line-height:1.12;letter-spacing:-1.5px;color:#10284b}.product-detail-hero p{color:#657084;max-width:620px}.product-detail-hero img{width:100%;max-height:430px;object-fit:contain;background:#fff;border-radius:12px;padding:8px;box-shadow:0 14px 40px #17203316}.detail-content{max-width:1000px;margin:auto}.detail-content>p{color:#5f6b7d}.detail-content h2{font-size:22px;color:#10284b;margin-top:30px}.detail-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 25px;padding-left:20px;color:#5f6b7d}.detail-list li::marker{color:#f47721}.detail-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
 @media(max-width:650px){.product-detail-hero{grid-template-columns:1fr;padding-top:40px;gap:25px}.product-detail-hero h1{font-size:37px}.detail-list{grid-template-columns:repeat(2,1fr)}.product-nav{display:flex;position:static;box-shadow:none;padding:0;gap:8px;flex-direction:row;flex-wrap:wrap;justify-content:flex-end}.product-nav a{font-size:10px;padding:5px}.product-nav .nav-cta{padding:7px}}
+
+
+/* K P INDUSTRIES premium black-and-gold theme — product detail pages */
+:root{--kp-black:#090909;--kp-panel:#151515;--kp-gold:#d4af37;--kp-gold-light:#f1d77a;--kp-white:#fff;--kp-muted:#b8b8b8}
+html,body{background:var(--kp-black);color:var(--kp-white)}
+.site-header{background:#090909;border-bottom:1px solid #d4af3740;box-shadow:0 3px 20px #d4af3720}
+.brand-mark,.brand-name,.product-detail-hero h1,.detail-content h2,.contact-details b{color:var(--kp-gold)}
+.brand-mark{border-right-color:var(--kp-gold)}
+.brand-name b,.brand-name small{color:var(--kp-gold-light)}
+.nav{color:#fff}
+.nav a:hover{color:var(--kp-gold-light)}
+.nav-cta,.primary{background:linear-gradient(135deg,#b58a20,#f1d77a,#b58a20);color:#090909!important}
+.eyebrow,.text-link,.contact-details a{color:var(--kp-gold)}
+.product-detail-hero{background:linear-gradient(120deg,#090909,#181818)}
+.product-detail-hero p,.detail-content>p{color:var(--kp-muted)}
+.product-detail-hero img{background:#171717;border:1px solid #d4af3750;box-shadow:0 15px 45px #000}
+.outline{border:1px solid var(--kp-gold);color:var(--kp-gold)}
+.section{background:#0b0b0b}
+.detail-list{color:#c5c5c5}
+.detail-list li::marker{color:var(--kp-gold)}
+footer{background:#050505;border-top:1px solid #d4af3750}
+footer p,footer small{color:#b8b8b8}
+footer div,.footer-brand b{color:var(--kp-gold)}
+@media(max-width:650px){.product-nav{background:#090909}.product-nav a{color:#fff}.product-nav .nav-cta{color:#090909!important}}
