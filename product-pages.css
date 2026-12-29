@@ -28,3 +28,59 @@ footer{background:#050505;border-top:1px solid #d4af3750}
 footer p,footer small{color:#b8b8b8}
 footer div,.footer-brand b{color:var(--kp-gold)}
 @media(max-width:650px){.product-nav{background:#090909}.product-nav a{color:#fff}.product-nav .nav-cta{color:#090909!important}}
+
+
+/* Premium black & gold refinement — K P INDUSTRIES */
+:root{--kp-bg:#090909;--kp-surface:#141414;--kp-surface-2:#1b1b1b;--kp-gold:#d4af37;--kp-gold-bright:#f1d77a;--kp-text:#f7f5ef;--kp-muted:#b9b5aa}
+html{background:var(--kp-bg);scroll-behavior:smooth}
+body{background:var(--kp-bg);color:var(--kp-text)}
+.site-header{background:rgba(9,9,9,.97);border-bottom:1px solid #d4af3755}
+.brand-mark,.brand-name,.product-card h3,.product-detail-hero h1,.detail-content h2,.contact-details b{color:var(--kp-gold)}
+.brand-name small{color:#c9b878}
+.nav{color:#f7f5ef}
+.nav a:hover,.text-link:hover{color:var(--kp-gold-bright)}
+.nav-cta,.primary{background:linear-gradient(135deg,#9f7718,#f1d77a 48%,#b58a20);color:#090909!important;box-shadow:0 5px 18px #d4af3725}
+.hero,.product-detail-hero{background:radial-gradient(ellipse at 78% 30%,#242016 0%,#111 42%,#090909 80%)}
+.hero h1,.section-heading h2,.catalogue-banner h2{color:#f8f5eb}
+.hero-copy>p,.section-heading p,.about p,.product-detail-hero p,.detail-content>p{color:var(--kp-muted)}
+.eyebrow,.text-link{color:var(--kp-gold)}
+.hero-image,.product-detail-hero img{background:#171717;border:1px solid #d4af3760;box-shadow:0 18px 48px #0009}
+.outline{border:1px solid var(--kp-gold);color:var(--kp-gold);background:transparent}
+.trust-strip{background:#151515;border-block:1px solid #d4af3745}
+.trust-strip span{color:#c7c1b3}
+.section,.products{background:#0d0d0d}
+.product-card{background:linear-gradient(145deg,#1b1b1b,#101010);border:1px solid #d4af3738;box-shadow:0 10px 28px #0007}
+.product-card:hover{border-color:#d4af37;box-shadow:0 16px 38px #000a,0 0 18px #d4af3715}
+.product-card img{background:#f7f6f1;border-bottom:1px solid #d4af3745}
+.product-card>div{background:#151515}
+.product-card h3{color:var(--kp-gold)}
+.product-card p{color:#c5c0b5}
+.catalogue-banner{background:linear-gradient(110deg,#17130a,#252016);border-block:1px solid #d4af3750}
+.catalogue-banner p{color:#d1c8b2}
+.contact-layout{color:var(--kp-text)}
+.contact-icon{background:#2b2413;color:var(--kp-gold);border:1px solid #d4af3745}
+.contact-details p{color:#e4dfd2}
+.contact-details small{color:#aaa397}
+.contact-details a{color:var(--kp-gold)}
+form{background:linear-gradient(145deg,#1b1b1b,#111);border:1px solid #d4af3745;box-shadow:0 12px 32px #0006}
+form label{color:#eee6d3}
+input,textarea{background:#090909;color:#fff;border:1px solid #5c502e}
+input::placeholder,textarea::placeholder{color:#938b79}
+input:focus,textarea:focus{border-color:var(--kp-gold);outline:1px solid #d4af3740}
+.form-note{color:#b9b1a0}
+footer{background:#050505;border-top:1px solid #d4af3750}
+footer p,footer small{color:#b8b2a5}
+footer div,.footer-brand b{color:var(--kp-gold)}
+.detail-list{color:#d0cabc}
+.detail-list li::marker{color:var(--kp-gold)}
+@media(max-width:650px){
+ .nav{background:#101010;border-bottom:1px solid #d4af3750}
+ .nav a{color:#f7f5ef}
+ .nav a:hover{color:var(--kp-gold-bright)}
+ .product-nav{background:#090909}
+ .product-nav a{color:#fff}
+ .product-nav .nav-cta{color:#090909!important}
+ .hero{background:radial-gradient(ellipse at top right,#211c10,#090909 70%)}
+ .product-card img{height:230px}
+ .contact-layout{gap:24px}
+}
