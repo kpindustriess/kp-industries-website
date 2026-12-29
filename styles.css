@@ -284,3 +284,7 @@ footer div,.footer-brand b{color:var(--kp-gold)}
  .product-card img{height:230px}
  .contact-layout{gap:24px}
 }
+
+
+/* Accessible product finder */
+.product-search-wrap{max-width:760px;margin:0 auto 28px;text-align:left}.product-search-wrap label{display:block;color:#d4af37;font-size:12px;font-weight:800;letter-spacing:.5px;margin:0 0 8px}.product-search-wrap input{width:100%;padding:15px 17px;border-radius:8px;background:#101010;border:1px solid #8c722d;color:#fff;font:inherit}.product-search-wrap input:focus{outline:2px solid #d4af37;outline-offset:2px}.product-search-status{font-size:12px;color:#b9b5aa;margin:8px 0 0}.product-card[hidden]{display:none!important}
